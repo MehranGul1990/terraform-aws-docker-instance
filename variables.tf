@@ -5,6 +5,7 @@ variable "instance_type" {
 
 variable "key_name" {
   type = string
+  description = "wright your keyname with no extention"
 }
 
 variable "num_of_instance" {
